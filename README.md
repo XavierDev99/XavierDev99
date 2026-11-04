@@ -29,17 +29,8 @@ Sou entusiasta de tecnologia e desenvolvimento de software, focado em construir 
 
 
 
----
-
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=XavierDev99&show_icons=true&theme=tokyonight" alt="Estatísticas do GitHub" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=XavierDev99&layout=compact&theme=tokyonight" alt="Linguagens mais usadas" height="170" />
-</div>
 
 ---
 
 ## 🌐 Conecte-se comigo
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jess%C3%A9-almeida-medeiros-060b18323/)
-[![Portfolio](https://img.shields.io/badge/Portfólio-000?style=for-the-badge&logo=about.me&logoColor=white)](SEU_PORTFOLIO_AQUI)
